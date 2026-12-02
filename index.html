@@ -10,10 +10,14 @@
 <meta property="og:description" content="Sports, portraits, street, travel and events, plus design work. Book a project.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rubem","alternateName":"whobenjj.media","jobTitle":"Photographer and designer","url":"https://whobenjj.com","sameAs":["https://instagram.com/whobenjj.media"]}</script>
 <link rel="canonical" href="https://whobenjj.com/">
-<link rel="icon" href="images/favicon.svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%B7%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon.png?v=3">
+<link rel="shortcut icon" href="/favicon.ico?v=3">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <meta property="og:url" content="https://whobenjj.com/">
 <meta property="og:image" content="https://whobenjj.com/images/og-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script src="/config.js"></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
 <style>
 :root{
@@ -152,7 +156,8 @@ figure:focus-visible{outline:3px solid #FF4A1C;outline-offset:3px}
 .lb-next{right:16px;top:50%;transform:translateY(-50%)}
 @media (max-width:760px){.lb{padding-bottom:80px}.lb-prev,.lb-next{top:auto;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:none}.lb-prev{left:24px}.lb-next{right:24px}.lb p{padding:0 8px}}
 
-.pk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.pk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+@media (max-width:1000px){.pk-grid{grid-template-columns:repeat(2,1fr)}}
 .pk h3{margin:0 0 4px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
 .pkg{padding:16px 0;border-top:1px solid var(--line)}
 .pkg b{display:block;font-size:18px}
@@ -192,8 +197,8 @@ figure:focus-visible{outline:3px solid #FF4A1C;outline-offset:3px}
       </div>
       <div class="stack">
         <div class="hero-photo"><img src="images/two-women-in-a-stand-up-grappling-exchange-in-a-bright-gym.webp" alt="Two women in a stand-up grappling exchange in a bright gym" width="960" height="640" fetchpriority="high" decoding="async"></div>
-        <div class="card c1" aria-hidden="true"><img src="images/hero-card-flash-portrait.webp" alt="" width="360" height="450" decoding="async"></div>
-        <div class="card c2" aria-hidden="true"><img src="images/hero-card-smiling-athlete.webp" alt="" width="360" height="450" decoding="async"></div>
+        <div class="card c1" aria-hidden="true"><img src="images/hero-card-poster-warm.webp" alt="" width="360" height="450" decoding="async"></div>
+        <div class="card c2" aria-hidden="true"><img src="images/hero-card-poster-blue.webp" alt="" width="360" height="450" decoding="async"></div>
       </div>
     </div>
   </div>
@@ -250,8 +255,13 @@ figure:focus-visible{outline:3px solid #FF4A1C;outline-offset:3px}
         <div class="pkg"><b>Event design pack</b><span>Poster, 3 social posts and a story</span><div class="pkr"><i class="price">$320</i><a class="pklink" href="#book" data-project="Design" data-type="Posters and flyers" data-pkg="Event design pack" data-price="$320">Book &rarr;</a></div></div>
         <div class="pkg"><b>Event bundle</b><span>3 hours of coverage plus the design pack</span><div class="pkr"><i class="price">$650</i><a class="pklink" href="#book" data-project="Photography" data-type="Other event" data-pkg="Event bundle" data-price="$650">Book &rarr;</a></div></div>
       </div>
+      <div class="pk"><h3>Property</h3>
+        <div class="pkg"><b>Property shoot</b><span>Interior and exterior photos of one property, edited and delivered online</span><div class="pkr"><i class="price">from $150</i><a class="pklink" href="#book" data-project="Photography" data-type="Property" data-pkg="Property shoot" data-price="from $150">Book &rarr;</a></div></div>
+        <div class="pkg"><b>Weekly deal</b><span>3 or more properties booked in the same week</span><div class="pkr"><i class="price">$135 each</i><a class="pklink" href="#book" data-project="Photography" data-type="Property" data-pkg="Weekly deal" data-price="$135 each">Book &rarr;</a></div></div>
+        <div class="pkg"><b>Monthly deal</b><span>8 or more properties booked in the same month</span><div class="pkr"><i class="price">$125 each</i><a class="pklink" href="#book" data-project="Photography" data-type="Property" data-pkg="Monthly deal" data-price="$125 each">Book &rarr;</a></div></div>
       </div>
-      <p class="pk-note">Add-ons: rush delivery +$75, extra hour +$120, extra edited photos $8 each. A 50% deposit holds your date, and travel outside Auckland, Tauranga and Raglan is covered by the client. Need something different? Ask for a custom quote in the form below.</p>
+      </div>
+      <p class="pk-note">Add-ons: rush delivery +$75, extra hour +$120, extra edited photos $8 each. A 50% deposit holds your date, and travel outside Auckland, Tauranga and Raglan is covered by the client. Property prices are per property, and agents or agencies booking regularly can ask for a custom monthly rate. Need something different? Ask for a custom quote in the form below.</p>
     </div>
   </section>
 
@@ -285,11 +295,11 @@ figure:focus-visible{outline:3px solid #FF4A1C;outline-offset:3px}
           <div class="two">
             <label>Project<select id="project"><option>Photography</option><option>Design</option></select></label>
             <label>Type of work
-              <select id="type"><option>Sports</option><option>Portrait</option><option>Street or travel</option><option>Other event</option><option>Something else</option></select>
+              <select id="type"><option>Sports</option><option>Portrait</option><option>Street or travel</option><option>Property</option><option>Other event</option><option>Something else</option></select>
             </label>
             </div>
           <label>Preferred date<input id="date" type="date"></label>
-          <label id="locL">Location<input id="loc" placeholder="City or venue"></label>
+          <label id="locL">Location<input id="loc" placeholder="City, venue or property address"></label>
           <label>Details<textarea id="msg" placeholder="Ideas, number of people, references"></textarea></label>
           <input id="hp" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
           <button class="btn" type="submit">Send booking request <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
@@ -308,9 +318,9 @@ figure:focus-visible{outline:3px solid #FF4A1C;outline-offset:3px}
 </footer>
 
 <script>
-var types={Photography:["Sports","Portrait","Street or travel","Other event","Something else"],Design:["Posters and flyers","Social content","Something else"]};
+var types={Photography:["Sports","Portrait","Street or travel","Property","Other event","Something else"],Design:["Posters and flyers","Social content","Something else"]};
 document.getElementById("project").addEventListener("change",function(){var t=document.getElementById("type");document.getElementById("locL").style.display=this.value==="Design"?"none":"";t.innerHTML="";types[this.value].forEach(function(o){var op=document.createElement("option");op.textContent=o;t.appendChild(op)})});
-var FORM={accessKey:"96723abf-b78e-4494-9bc6-f5db61951166",endpoint:"96723abf-b78e-4494-9bc6-f5db61951166"};
+var FORM=window.FORM_CONFIG||{accessKey:"",endpoint:""};
 /* To receive booking requests by email, paste a Web3Forms access key above, or a Formspree form URL in endpoint. */
 document.getElementById("f").addEventListener("submit",function(e){
   e.preventDefault();
